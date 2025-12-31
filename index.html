@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lista 2 – Razão e Proporção (Questões 01–42)</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f6f7fb; padding:20px; }
+    .header { display:flex; align-items:center; gap:15px; margin-bottom:20px; }
+    .header img { height:50px; }
+    .header h1 { margin:0; font-size:22px; }
+
+    .progress-box { background:#fff; padding:12px; border-radius:10px; margin-bottom:25px; box-shadow:0 4px 10px rgba(0,0,0,0.05); }
+    .progress-bar { height:10px; background:#e0e0e0; border-radius:10px; overflow:hidden; margin-top:8px; }
+    .progress-fill { height:100%; width:0%; background:#6c5ce7; transition:0.3s; }
+
+    .questao { background:#fff; border-radius:12px; padding:20px; margin-bottom:20px; box-shadow:0 4px 10px rgba(0,0,0,0.05); }
+    .topo-questao { display:flex; justify-content:space-between; align-items:center; }
+    .numero { font-weight:bold; }
+
+    .dificuldade { padding:4px 10px; border-radius:20px; font-size:12px; font-weight:bold; color:#fff; }
+    .facil { background:#2ecc71; }
+    .medio { background:#f39c12; }
+    .dificil { background:#e74c3c; }
+
+    .fonte { font-size:12px; color:#555; margin:6px 0 12px 0; }
+
+    .alternativas label { display:block; background:#f1f3f8; padding:10px; border-radius:8px; margin-bottom:8px; cursor:pointer; transition: background-color 0.3s ease;}
+    .alternativas label:hover { background-color: #dfe6e9; }
+
+    .acoes { display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; }
+    .acoes button, .acoes select { padding:6px 10px; border:none; border-radius:6px; font-size:12px; cursor:pointer; }
+    .acerto { background:#55efc4; }
+    .erro { background:#ff7675; color:#fff; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  
+  <button onclick="window.location.href='https://sites.google.com/view/listasdequestes/listas-de-matem%C3%A1tica';" 
+          style="margin-bottom: 20px; padding: 8px 16px; font-size: 14px; cursor: pointer;">Voltar</button>
+
+<button id="btn-todas-questoes" 
+        style="background:#6c5ce7; color:#fff; border:none; padding:8px 16px; font-size:14px; cursor:pointer; margin-bottom:20px; margin-left:10px;">
+  Ver todas as questões
+</button>
+
+<div id="lista-questoes" style="display:none; margin-bottom:20px;">
+  <!-- Números das questões aparecerão aqui -->
+</div>
+
+  <div class="header">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767187421/Logomarca_zev7vf.png alt="GB Cursos" />
+    <h1>Lista 2 – Razão e Proporção (01–42)</h1>
+  </div>
+
+  <div class="progress-box">
+    <strong>Progresso:</strong> <span id="contador">0</span>/42 concluídas
+    <div class="progress-bar"><div class="progress-fill" id="progress"></div></div>
+  </div>
+  
+  <!-- Modal de finalização -->
+<div id="modal-final" style="
+  display: none; position: fixed; top:0; left:0; width: 100%; height: 100%; 
+  background: rgba(0,0,0,0.7); justify-content: center; align-items: center; z-index: 9999;
+">
+  <div style="
+    background:#fff; padding: 25px 30px; border-radius: 12px; max-width: 400px; width: 90%;
+    text-align: center; box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  ">
+    <h2>Parabéns! Você concluiu a lista.</h2>
+    <p id="resultado-dificuldades" style="font-size: 16px; margin: 20px 0;"></p>
+    <button onclick="fecharModal()" style="
+      background:#6c5ce7; color:#fff; border:none; padding: 10px 20px; font-size: 14px;
+      cursor: pointer; border-radius: 6px;"
+    >Fechar</button>
+  </div>
+</div>
+
+
+  <!-- QUESTÃO 01 -->
+  <div class="questao" data-id="1" id="questao-1">
+    <div class="topo-questao">
+      <div class="numero">Questão 01</div>
+      <div class="dificuldade medio">Médio</div>
+    </div>
+    <div class="fonte">ENEM 2014</div>
+    <p>Diariamente, uma residência consome 20.160 Wh. Essa residência possui 100 células solares retangulares (dispositivos capazes de converter a luz solar em energia elétrica) de dimensões 6 cm x 8 cm. Cada uma das tais células produz, ao longo do dia, 24 Wh por centímetro de diagonal. O proprietário dessa residência quer produzir, por dia, exatamente a mesma quantidade de energia que sua casa consome. 
+    </p>Qual deve ser a ação desse proprietário para que ele atinja o seu objetivo?
+    <div class="alternativas">
+      <label><input type="radio" name="q1" value="A">A) Retirar 16 células</label>
+      <label><input type="radio" name="q1" value="B">B) Retirar 40 células</label>
+      <label><input type="radio" name="q1" value="C">C) Acrescentar 5 células</label>
+      <label><input type="radio" name="q1" value="D">D) Acrescentar 20 células</label>
+      <label><input type="radio" name="q1" value="E">E) Acrescentar 40 células</label>
+    </div>
+    <div class="acoes">
+      <button class="acerto" onclick="concluir(1)">Concluí</button>
+      <button onclick="proximaQuestao(1)">Próxima questão</button>
+      <button onclick="questaoAnterior(1)">Questão anterior</button>
+      <button onclick="refazerQuestao(1)">Refazer</button>
+    </div>
+  </div>
+
+  <!-- QUESTÃO 02 -->
+  <div class="questao" data-id="2" id="questao-2" style="display:none;">
+    <div class="topo-questao">
+      <div class="numero">Questão 02</div>
+      <div class="dificuldade medio">Médio</div>
+    </div>
+    <div class="fonte">ENEM LIBRAS 2017</div>
+    <p>
+      Atualmente, muitas pessoas procuram realizar uma dieta mais saudável. Um dos principais objetivos é a redução do consumo calórico. O gráfico fornece o valor energético, em kcal, em função do volume da porção, em mL, para cinco diferentes tipos de bebidas: A, B, C, D e E.
+    </p>
+
+    <!-- Imagem inserida aqui -->
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767187946/Atualmente-muitas-pessoas-procuram-realizar_n6apkw.webp alt="Gráfico valor energético das bebidas" style="max-width:100%; height:auto; margin:15px 0;" />
+
+    <p><strong>Entre esses cinco tipos de bebidas, qual deles deve ser escolhido por uma pessoa que deseja reduzir o seu consumo calórico?</strong></p>
+    <div class="alternativas">
+      <label><input type="radio" name="q2" value="A">a) A</label>
+      <label><input type="radio" name="q2" value="B">b) B</label>
+      <label><input type="radio" name="q2" value="C">c) C</label>
+      <label><input type="radio" name="q2" value="D">d) D</label>
+      <label><input type="radio" name="q2" value="E">e) E</label>
+    </div>
+    <div class="acoes">
+      <button class="acerto" onclick="concluir(2)">Concluí</button>
+      <button onclick="proximaQuestao(2)">Próxima questão</button>
+      <button onclick="questaoAnterior(2)">Questão anterior</button>
+      <button onclick="refazerQuestao(2)">Refazer</button>
+    </div>
+  </div>
+  
+  <!-- QUESTÃO 03 -->
+<div class="questao" data-id="3" id="questao-3" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 03</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2016</div>
+  <p>O governo de um estado irá priorizar investimentos financeiros, na área de saúde, em uma das cinco cidades apresentadas na tabela.</p>
+
+  <!-- Espaço para imagem -->
+  <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767188045/image-73_kray2o.png alt="Tabela das cidades" style="max-width:100%; height:auto; margin:15px 0;" />
+
+  <p><strong>A cidade a ser contemplada será aquela que apresentar a maior razão entre número de habitantes e quantidade de médicos.
+Qual dessas cidades deverá ser contemplada?</strong></p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q3" value="A">A) M</label>
+    <label><input type="radio" name="q3" value="B">B) X</label>
+    <label><input type="radio" name="q3" value="C">C) Y</label>
+    <label><input type="radio" name="q3" value="D">D) Z</label>
+    <label><input type="radio" name="q3" value="E">E) W</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(3)">Concluí</button>
+    <button onclick="proximaQuestao(3)">Próxima questão</button>
+    <button onclick="questaoAnterior(3)">Questão anterior</button>
+    <button onclick="refazerQuestao(3)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 04 -->
+<div class="questao" data-id="4" id="questao-4" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 04</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2020</div>
+  <p>
+    Uma dona de casa vai ao supermercado para comprar dois fardos de refrigerantes, contendo cada um deles seis unidades de 0,6 litro. Lá chegando, verificou não existirem fardos nem no formato e nem na capacidade desejados. Decidiu, então, comprar os refrigerantes em unidades avulsas, de mesma capacidade, de forma a obter, no mínimo, a mesma quantidade de líquido desejada inicialmente, gastando o mínimo de dinheiro. As opções de embalagens e respectivos preços existentes no supermercado são dados no quadro.
+  </p>
+
+  <!-- Espaço para a imagem -->
+  <div style="margin:15px 0;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767188451/IMG_2836_spy7gp.webp  alt="Opções de embalagens e preços" style="max-width:100%; height:auto;" />
+  </div>
+  
+    <p><strong>Qual é a opção de embalagem, em litro, que proporcionará maior economia para essa dona de casa?</strong></p>
+  <div class="alternativas">
+    <label><input type="radio" name="q4" value="A">a) 1,0</label>
+    <label><input type="radio" name="q4" value="B">b) 1,5</label>
+    <label><input type="radio" name="q4" value="C">c) 2,0</label>
+    <label><input type="radio" name="q4" value="D">d) 2,5</label>
+    <label><input type="radio" name="q4" value="E">e) 3,0</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(4)">Concluí</button>
+    <button onclick="proximaQuestao(4)">Próxima questão</button>
+    <button onclick="questaoAnterior(4)">Questão anterior</button>
+    <button onclick="refazerQuestao(4)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 05 -->
+<div class="questao" data-id="5" id="questao-5" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 05</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM 2014</div>
+  <p>
+    Boliche é um jogo em que se arremessa uma bola sobre uma pista para atingir dez pinos, dispostos em uma formação de base triangular, buscando derrubar o maior número de pinos. A razão entre o total de vezes em que o jogador derruba todos os pinos e o número de jogadas determina seu desempenho.
+    Em uma disputa entre cinco jogadores, foram obtidos os seguintes resultados:
+  </p>
+
+  <p>
+    Jogador I – Derrubou todos os pinos 50 vezes em 85 jogadas.<br>
+    Jogador II – Derrubou todos os pinos 40 vezes em 65 jogadas.<br>
+    Jogador III – Derrubou todos os pinos 20 vezes em 65 jogadas.<br>
+    Jogador IV – Derrubou todos os pinos 30 vezes em 40 jogadas.<br>
+    Jogador V – Derrubou todos os pinos 48 vezes em 90 jogadas.<br>
+  </p>
+
+  <p><strong>Qual desses jogadores apresentou maior desempenho?</strong></p>
+  <div class="alternativas">
+    <label><input type="radio" name="q5" value="A">A) I</label>
+    <label><input type="radio" name="q5" value="B">B) II</label>
+    <label><input type="radio" name="q5" value="C">C) III</label>
+    <label><input type="radio" name="q5" value="D">D) IV</label>
+    <label><input type="radio" name="q5" value="E">E) V</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(5)">Concluí</button>
+    <button onclick="proximaQuestao(5)">Próxima questão</button>
+    <button onclick="questaoAnterior(5)">Questão anterior</button>
+    <button onclick="refazerQuestao(5)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 06 -->
+<div class="questao" data-id="6" id="questao-6" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 06</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM 2021</div>
+  <p>
+    Uma unidade de medida comum usada para expressar áreas de terrenos de grandes dimensões é o hectare, que equivale a 10 000 m². Um fazendeiro decide fazer um loteamento utilizando 3 hectares de sua fazenda, dos quais 0,9 hectare será usado para a construção de ruas e calçadas e o restante será dividido em terrenos com área de 300 m² cada um. Os 20 primeiros terrenos vendidos terão preços promocionais de R$ 20 000,00 cada, e os demais, R$ 30 000,00 cada. 
+  </p>
+  <p><strong>Nas condições estabelecidas, o valor total, em real, obtido pelo fazendeiro com a venda de todos os terrenos será igual a</strong></p>
+  <div class="alternativas">
+    <label><input type="radio" name="q6" value="A">a) 700 000.</label>
+    <label><input type="radio" name="q6" value="B">b) 1 600 000.</label>
+    <label><input type="radio" name="q6" value="C">c) 1 900 000.</label>
+    <label><input type="radio" name="q6" value="D">d) 2 200 000.</label>
+    <label><input type="radio" name="q6" value="E">e) 2 800 000.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(6)">Concluí</button>
+    <button onclick="proximaQuestao(6)">Próxima questão</button>
+    <button onclick="questaoAnterior(6)">Questão anterior</button>
+    <button onclick="refazerQuestao(6)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 07 -->
+<div class="questao" data-id="7" id="questao-7" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 07</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2024</div>
+  <p>
+    Uma pessoa ampliou uma foto no computador e, ao imprimi-la, verificou que a qualidade não estava boa. Assim, ficou curioso em saber as grandezas envolvidas no parâmetro que define a qualidade de uma imagem. Ao pesquisar, descobriu que um parâmetro que define a qualidade da imagem, ou resolução, pode ser considerado pela quantidade de pontos, chamados pixels, que há em cada quadradinho de 1 cm de lado contido na imagem.
+  </p>
+  <p><strong>Considerando a pesquisa realizada, a unidade de medida do parâmetro de qualidade de uma imagem é expressa por</strong></p>
+  <div class="alternativas">
+    <label><input type="radio" name="q7" value="A">A) cm<sup>2</sup> · pixel</label>
+    <label><input type="radio" name="q7" value="B">B) cm · pixel</label>
+    <label><input type="radio" name="q7" value="C">C) cm / (pixel)<sup>2</sup></label>
+    <label><input type="radio" name="q7" value="D">D) pixel / cm</label>
+    <label><input type="radio" name="q7" value="E">E) pixel / cm<sup>2</sup></label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(7)">Concluí</button>
+    <button onclick="proximaQuestao(7)">Próxima questão</button>
+    <button onclick="questaoAnterior(7)">Questão anterior</button>
+    <button onclick="refazerQuestao(7)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 08 -->
+<div class="questao" data-id="8" id="questao-8" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 08</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2023</div>
+  <p>
+    Em radiometria, a potência radiante emitida por uma fonte de radiação é diretamente proporcional à quantidade de energia, em joule (J), irradiada pela fonte, e inversamente proporcional ao intervalo de tempo, em segundo (s), que a fonte necessita para emitir essa energia. Por meio de sensores adequados, localizados em diferentes distâncias da fonte, medidas em metro (m), é possível medir a potência radiante por unidade de área que chega àquela posição.
+  </p>
+  <p><strong>A expressão que representa a unidade de medida para a grandeza potência radiante por unidade de área é?</strong></p>
+  <div class="alternativas">
+    <label><input type="radio" name="q8" value="A">A) J · s · m²</label>
+    <label><input type="radio" name="q8" value="B">B) J · s · m</label>
+    <label><input type="radio" name="q8" value="C">C) J / (s · m)</label>
+    <label><input type="radio" name="q8" value="D">D) (J/s) · m²</label>
+    <label><input type="radio" name="q8" value="E">E) J / (s · m²)</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(8)">Concluí</button>
+    <button onclick="proximaQuestao(8)">Próxima questão</button>
+    <button onclick="questaoAnterior(8)">Questão anterior</button>
+    <button onclick="refazerQuestao(8)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 09 -->
+<div class="questao" data-id="9" id="questao-9" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 09</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2024</div>
+  <p>
+    Os preços da gasolina e do etanol no Brasil são frequentemente noticiados nos telejornais. Após pesquisa realizada pelo Índice de Preços Ticket Car (IPTC), os preços desses combustíveis, em real por litro, em quatro estados e no Distrito Federal, foram divulgados pelo telejornal, conforme o quadro.
+  </p>
+
+  <!-- Espaço para a imagem -->
+  <div style="margin:15px 0;">
+   <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767187570/Os-precos-da-gasolina_uvtucc.webp alt="Preços da gasolina e do etanol em diferentes estados" style="max-width:100%; height:auto;" />
+  </div>
+
+  <p><strong>Dentre os locais divulgados pelo telejornal, o que apresenta a maior razão entre os preços, em real por litro, da gasolina e do etanol é</strong></p>
+  <div class="alternativas">
+    <label><input type="radio" name="q9" value="A">A) Distrito Federal.</label>
+    <label><input type="radio" name="q9" value="B">B) Goiás.</label>
+    <label><input type="radio" name="q9" value="C">C) Mato Grosso.</label>
+    <label><input type="radio" name="q9" value="D">D) Rio de Janeiro.</label>
+    <label><input type="radio" name="q9" value="E">E) São Paulo.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(9)">Concluí</button>
+    <button onclick="proximaQuestao(9)">Próxima questão</button>
+    <button onclick="questaoAnterior(9)">Questão anterior</button>
+    <button onclick="refazerQuestao(9)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 10 -->
+<div class="questao" data-id="10" id="questao-10" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 10</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2017</div>
+  <p>
+    No próximo fim de semana, uma pessoa receberá visitas em sua casa, precisando, portanto, comprar refrigerante. Para isso, ela fez a pesquisa de preços em dois supermercados e montou esta tabela.
+  </p>
+
+  <!-- Espaço para a imagem -->
+  <div style="margin:15px 0;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767188568/image-6.png_ulto8d.webp alt="Tabela de preços de refrigerantes em dois supermercados" style="max-width:100%; height:auto;" />
+  </div>
+
+  <p>
+    Ela pretende comprar apenas garrafas que tenham a mesma capacidade. Independente de em qual supermercado essa pessoa fará a compra, a fim de ter o menor custo, ela deverá adquirir garrafas com que capacidade?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q10" value="A">a) 500 mL</label>
+    <label><input type="radio" name="q10" value="B">b) 1,5 L</label>
+    <label><input type="radio" name="q10" value="C">c) 2,0 L</label>
+    <label><input type="radio" name="q10" value="D">d) 2,5 L</label>
+    <label><input type="radio" name="q10" value="E">e) 3,0 L</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(10)">Concluí</button>
+    <button onclick="proximaQuestao(10)">Próxima questão</button>
+    <button onclick="questaoAnterior(10)">Questão anterior</button>
+    <button onclick="refazerQuestao(10)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 11 -->
+<div class="questao" data-id="11" id="questao-11" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 11</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM 2020 - REAPLICAÇÃO</div>
+  <p>
+  Após o término das inscrições de um concurso, cujo número de vagas é fixo, foi divulgado que a razão entre o número de candidatos e o número de vagas, nesta ordem, era igual a 300. Entretanto, as inscrições foram prorrogadas, inscrevendo-se mais 4 000 candidatos, fazendo com que a razão anteriormente referida passasse a ser igual a 400. Todos os candidatos inscritos fizeram a prova, e o total de candidatos aprovados foi igual à quantidade de vagas. Os demais candidatos foram reprovados.<br>
+  Nestas condições, quantos foram os candidatos reprovados?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q11" value="A">A) 11.960</label>
+    <label><input type="radio" name="q11" value="B">B) 11.970</label>
+    <label><input type="radio" name="q11" value="C">C) 15.960</label>
+    <label><input type="radio" name="q11" value="D">D) 15.970</label>
+    <label><input type="radio" name="q11" value="E">E) 19.960</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(11)">Concluí</button>
+    <button onclick="proximaQuestao(11)">Próxima questão</button>
+    <button onclick="questaoAnterior(11)">Questão anterior</button>
+    <button onclick="refazerQuestao(11)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 12 -->
+<div class="questao" data-id="12" id="questao-12" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 12</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM 2016</div>
+  <p>
+    Para garantir a segurança de um grande evento público que terá início às 4 h da tarde, um organizador precisa monitorar a quantidade de pessoas presentes em cada instante. Para cada 2.000 pessoas se faz necessária a presença de um policial. Além disso, estima-se uma densidade de quatro pessoas por metro quadrado de área de terreno ocupado. Às 10 h da manhã, o organizador verifica que a área de terreno já ocupada equivale a um quadrado com lados medindo 500 m. Porém, nas horas seguintes, espera-se que o público aumente a uma taxa de 120.000 pessoas por hora até o início do evento, quando não será mais permitida a entrada de público.<br>
+    Quantos policiais serão necessários no início do evento para garantir a segurança?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q12" value="A">A) 360</label>
+    <label><input type="radio" name="q12" value="B">B) 485</label>
+    <label><input type="radio" name="q12" value="C">C) 560</label>
+    <label><input type="radio" name="q12" value="D">D) 740</label>
+    <label><input type="radio" name="q12" value="E">E) 860</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(12)">Concluí</button>
+    <button onclick="proximaQuestao(12)">Próxima questão</button>
+    <button onclick="questaoAnterior(12)">Questão anterior</button>
+    <button onclick="refazerQuestao(12)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 13 -->
+<div class="questao" data-id="13" id="questao-13" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 13</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2024</div>
+  <p>
+    Um engenheiro civil organizou duas equipes de pedreiros, I e II, para a construção de um muro bastante extenso. Todos os pedreiros, de ambas as equipes, apresentam o mesmo rendimento por hora trabalhada frente à construção planejada. A equipe I era composta por 3 pedreiros, que construíram 36 metros quadrados de muro, em 2 dias, trabalhando 6 horas por dia. A equipe II era composta por 5 pedreiros, que trabalharam 8 horas diárias, durante 6 dias.<br>
+    Quantos metros quadrados a equipe II construiu a mais do que a equipe I?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q13" value="A">A) 144</label>
+    <label><input type="radio" name="q13" value="B">B) 180</label>
+    <label><input type="radio" name="q13" value="C">C) 204</label>
+    <label><input type="radio" name="q13" value="D">D) 240</label>
+    <label><input type="radio" name="q13" value="E">E) 276</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(13)">Concluí</button>
+    <button onclick="proximaQuestao(13)">Próxima questão</button>
+    <button onclick="questaoAnterior(13)">Questão anterior</button>
+    <button onclick="refazerQuestao(13)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 14 -->
+<div class="questao" data-id="14" id="questao-14" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 14</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2022</div>
+  <p>
+    Com o intuito de fazer bombons para vender, uma doceira comprou uma barra de 2 kg de chocolate e 1 L de creme de leite. De acordo com a receita, cada bombom deverá ter exatamente 34 g de chocolate e 12 mL de creme de leite.<br>
+    Respeitando os critérios estabelecidos, quantos bombons a doceira poderá fazer utilizando o máximo que puder os ingredientes comprados?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q14" value="A">A) 5.</label>
+    <label><input type="radio" name="q14" value="B">B) 8.</label>
+    <label><input type="radio" name="q14" value="C">C) 58.</label>
+    <label><input type="radio" name="q14" value="D">D) 71.</label>
+    <label><input type="radio" name="q14" value="E">E) 83.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(14)">Concluí</button>
+    <button onclick="proximaQuestao(14)">Próxima questão</button>
+    <button onclick="questaoAnterior(14)">Questão anterior</button>
+    <button onclick="refazerQuestao(14)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 15 -->
+<div class="questao" data-id="15" id="questao-15" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 15</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2018</div>
+  <p>
+    Em um jogo de tabuleiro, a pontuação é marcada com fichas coloridas. Cada ficha vermelha vale um ponto. Três fichas vermelhas podem ser trocadas por uma azul, três fichas azuis podem ser trocadas por uma branca, e três fichas brancas podem ser trocadas por uma verde. Ao final do jogo, os jogadores A, B e C terminaram, cada um, com as quantidades de fichas, conforme a tabela seguinte:
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767188663/image-103_hdadkh.webp alt="Tabela de fichas dos jogadores" style="max-width:100%; height:auto;" />
+  </div>
+
+ <p><strong>De acordo com essa tabela, as classificações em primeiro, segundo e terceiro lugares ficaram, respectivamente, para os jogadores</strong></p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q15" value="A">A) A, B e C.</label>
+    <label><input type="radio" name="q15" value="B">B) B, A e C.</label>
+    <label><input type="radio" name="q15" value="C">C) C, B e A.</label>
+    <label><input type="radio" name="q15" value="D">D) B, C e A.</label>
+    <label><input type="radio" name="q15" value="E">E)  C, A e B.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(15)">Concluí</button>
+    <button onclick="proximaQuestao(15)">Próxima questão</button>
+    <button onclick="questaoAnterior(15)">Questão anterior</button>
+    <button onclick="refazerQuestao(15)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 16 -->
+<div class="questao" data-id="16" id="questao-16" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 16</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM LIBRAS 2017</div>
+  <p>
+    Um andarilho subiu uma montanha por uma trilha sinuosa. Essa trilha possui 100 metros de trechos íngremes e 1.400 metros de trechos suaves. Um escalador subiu essa mesma montanha por uma via de escalada vertical de 400 metros e uma trilha de trecho suave de 100 metros.<br>
+    A razão entre a distância de subida da montanha do escalador em relação à do andarilho é.
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q16" value="A">A) 1/15</label>
+    <label><input type="radio" name="q16" value="B">B) 1/4</label>
+    <label><input type="radio" name="q16" value="C">C) 1/3</label>
+    <label><input type="radio" name="q16" value="D">D) 3</label>
+    <label><input type="radio" name="q16" value="E">E) 14</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(16)">Concluí</button>
+    <button onclick="proximaQuestao(16)">Próxima questão</button>
+    <button onclick="questaoAnterior(16)">Questão anterior</button>
+    <button onclick="refazerQuestao(16)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 17 -->
+<div class="questao" data-id="17" id="questao-17" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 17</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM CANCELADO 2009</div>
+  <p>
+    Os calendários usados pelos diferentes povos da Terra são muito variados. O calendário islâmico, por exemplo, é lunar, e nele cada mês tem sincronia com a fase da lua. O calendário maia segue o ciclo de Vênus, com cerca de 584 dias, e cada 5 ciclos de Vênus corresponde a 8 anos de 365 dias da Terra.<br>
+    MATSUURA, Oscar. Calendários e o fluxo do tempo. Scientific American Brasil.<br>
+    Disponível em: http://www.uol.com.br. Acesso em: 14 out. 2008 (adaptado).<br>
+    Quantos ciclos teria, em Vênus, um período terrestre de 48 anos?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q17" value="A">A) 30 ciclos.</label>
+    <label><input type="radio" name="q17" value="B">B) 40 ciclos.</label>
+    <label><input type="radio" name="q17" value="C">C) 73 ciclos.</label>
+    <label><input type="radio" name="q17" value="D">D) 240 ciclos.</label>
+    <label><input type="radio" name="q17" value="E">E) 384 ciclos.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(17)">Concluí</button>
+    <button onclick="proximaQuestao(17)">Próxima questão</button>
+    <button onclick="questaoAnterior(17)">Questão anterior</button>
+    <button onclick="refazerQuestao(17)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 18 -->
+<div class="questao" data-id="18" id="questao-18" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 18</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM 2023</div>
+  <p>
+    O calendário maia apresenta duas contagens simultâneas de anos, o chamado ano Tzolkim, composto por 260 dias e que determinava o calendário religioso, e o ano Haab, composto por 365 dias e que determinava o calendário agrícola. Um historiador encontrou evidências de que gerações de uma mesma família governaram certa comunidade maia pelo período de 20 ciclos, sendo cada ciclo formado por 52 anos Haab.<br>
+    Disponível em: www.suapesquisa.com. Acesso em: 20 ago. 2014.<br>
+    De acordo com as informações fornecidas, durante quantos anos Tzolkim aquela comunidade maia foi governada por tal família?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q18" value="A">A) 741.</label>
+    <label><input type="radio" name="q18" value="B">B) 1.040.</label>
+    <label><input type="radio" name="q18" value="C">C) 1.460.</label>
+    <label><input type="radio" name="q18" value="D">D) 2.100.</label>
+    <label><input type="radio" name="q18" value="E">E) 5.200.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(18)">Concluí</button>
+    <button onclick="proximaQuestao(18)">Próxima questão</button>
+    <button onclick="questaoAnterior(18)">Questão anterior</button>
+    <button onclick="refazerQuestao(18)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 19 -->
+<div class="questao" data-id="19" id="questao-19" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 19</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM PPL 2022</div>
+  <p>
+    Um jovem, no trajeto que usa para ir para a escola, sempre passa por um grande relógio digital que há no centro da sua cidade e compara a hora nele mostrada com a hora que marca o seu relógio de pulso. Ao longo de 30 dias de observação, constata que o seu relógio atrasa 2 minutos, a cada 15 dias, em relação ao do centro da cidade.<br>
+    Após 90 dias, sem nenhum dos dois relógios receberem ajustes e mantida a mesma parcela de atraso diário, ao ler as marcações de horário dos dois relógios, verificou que o do centro da cidade marcava exatamente 7 horas.<br>
+    Qual horário marcava seu relógio de pulso nesse instante?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q19" value="A">a) 6 h e 48 min</label>
+    <label><input type="radio" name="q19" value="B">b) 6 h e 54 min</label>
+    <label><input type="radio" name="q19" value="C">c) 6 h e 58 min</label>
+    <label><input type="radio" name="q19" value="D">d) 7 h e 06 min</label>
+    <label><input type="radio" name="q19" value="E">e) 7 h e 12 min</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(19)">Concluí</button>
+    <button onclick="proximaQuestao(19)">Próxima questão</button>
+    <button onclick="questaoAnterior(19)">Questão anterior</button>
+    <button onclick="refazerQuestao(19)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 20 -->
+<div class="questao" data-id="20" id="questao-20" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 20</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM 2022</div>
+  <p>
+    Um borrifador de atuação automática libera, a cada acionamento, uma mesma quantidade de inseticida. O recipiente desse produto, quando cheio, contém 360 mL de inseticida, que duram 60 dias se o borrifador permanecer ligado ininterruptamente e for acionado a cada 48 minutos.<br>
+    A quantidade de inseticida que é liberada a cada acionamento do borrifador, em mililitro, é
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q20" value="A">a) 0,125.</label>
+    <label><input type="radio" name="q20" value="B">b) 0,200.</label>
+    <label><input type="radio" name="q20" value="C">c) 4,800.</label>
+    <label><input type="radio" name="q20" value="D">d) 6,000.</label>
+    <label><input type="radio" name="q20" value="E">e) 12,000.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(20)">Concluí</button>
+    <button onclick="proximaQuestao(20)">Próxima questão</button>
+    <button onclick="questaoAnterior(20)">Questão anterior</button>
+    <button onclick="refazerQuestao(20)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 21 -->
+<div class="questao" data-id="21" id="questao-21" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 21</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2020</div>
+  <p>
+    Um banho propicia ao indivíduo um momento de conforto e reenergização. Porém, o desperdício de água gera prejuízo para todos.<br>
+    Considere que cada uma das cinco pessoas de uma família toma dois banhos por dia, de 15 minutos cada. Sabe-se que a cada hora de banho são gastos aproximadamente 540 litros de água. Considerando que um mês tem 30 dias, podemos perceber que o consumo de água é bem significativo.<br>
+    A quantidade total de litros de água consumida, nos banhos dessa família, durante um mês, é mais próxima de
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q21" value="A">a) 1 350.</label>
+    <label><input type="radio" name="q21" value="B">b) 2 700.</label>
+    <label><input type="radio" name="q21" value="C">c) 20 250.</label>
+    <label><input type="radio" name="q21" value="D">d) 20 520.</label>
+    <label><input type="radio" name="q21" value="E">e) 40 500.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(21)">Concluí</button>
+    <button onclick="proximaQuestao(21)">Próxima questão</button>
+    <button onclick="questaoAnterior(21)">Questão anterior</button>
+    <button onclick="refazerQuestao(21)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 22 -->
+<div class="questao" data-id="22" id="questao-22" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 22</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM DIGITAL 2020</div>
+  <p>
+    Em um país, as infrações de trânsito são classificadas de acordo com sua gravidade. Infrações dos tipos leves e médias acrescentam, respectivamente, 3 e 4 pontos na carteira de habilitação do infrator, além de multas a serem pagas. Um motorista cometeu 5 infrações de trânsito. Em consequência teve 17 pontos acrescentados em sua carteira de habilitação.<br>
+    Qual é a razão entre o número de infrações do tipo leve e o número de infrações do tipo média cometidas por esse motorista?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q22" value="A">a) 1/4</label>
+    <label><input type="radio" name="q22" value="B">b) 3/2</label>
+    <label><input type="radio" name="q22" value="C">c) 3/4</label>
+    <label><input type="radio" name="q22" value="D">d) 5/17</label>
+    <label><input type="radio" name="q22" value="E">e) 7/17</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(22)">Concluí</button>
+    <button onclick="proximaQuestao(22)">Próxima questão</button>
+    <button onclick="questaoAnterior(22)">Questão anterior</button>
+    <button onclick="refazerQuestao(22)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 23 -->
+<div class="questao" data-id="23" id="questao-23" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 23</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM 2024</div>
+  <p>
+    A densidade demográfica de uma região é definida como sendo a razão entre o número de habitantes dessa região e sua área, expressa na unidade habitantes por quilômetro quadrado.<br>
+    Uma região R é subdividida em várias outras, sendo uma delas a região Q. A área de Q é igual a três quartos da área de R, e o número de habitantes de Q é igual à metade do número de habitantes de R. As densidades demográficas correspondentes a essas regiões são denotadas por d(Q) e d(R).<br>
+    A expressão que relaciona d(Q) e d(R) é
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q23" value="A">A) d(Q) = (1/4) d(R).</label>
+    <label><input type="radio" name="q23" value="B">B) d(Q) = (1/2) d(R).</label>
+    <label><input type="radio" name="q23" value="C">C) d(Q) = (3/4) d(R).</label>
+    <label><input type="radio" name="q23" value="D">D) d(Q) = (3/2) d(R).</label>
+    <label><input type="radio" name="q23" value="E">E) d(Q) = (2/3) d(R).</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(23)">Concluí</button>
+    <button onclick="proximaQuestao(23)">Próxima questão</button>
+    <button onclick="questaoAnterior(23)">Questão anterior</button>
+    <button onclick="refazerQuestao(23)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 24 -->
+<div class="questao" data-id="24" id="questao-24" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 24</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM 2015</div>
+  <p>
+    Um pesquisador, ao explorar uma floresta, fotografou uma caneta de 16,8 cm de comprimento ao lado de uma pegada. O comprimento da caneta (c), a largura (L) e o comprimento (C) da pegada, na fotografia, estão indicados no esquema.
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767188733/Imagem-PNG-20.png_avy2ee.webp alt="Esquema da caneta e pegada" style="max-width:100%; height:auto;" />
+  </div>
+
+  <p><strong>A largura e o comprimento reais da pegada, em centímetros, são, respectivamente, iguais a</strong></p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q24" value="A">A) 4,9 e 7,6</label>
+    <label><input type="radio" name="q24" value="B">B) 8,6 e 9,8</label>
+    <label><input type="radio" name="q24" value="C">C) 14,2 e 15,4</label>
+    <label><input type="radio" name="q24" value="D">D) 26,4 e 40,8</label>
+    <label><input type="radio" name="q24" value="E">E) 27,5 e 42,5</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(24)">Concluí</button>
+    <button onclick="proximaQuestao(24)">Próxima questão</button>
+    <button onclick="questaoAnterior(24)">Questão anterior</button>
+    <button onclick="refazerQuestao(24)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 25 -->
+<div class="questao" data-id="25" id="questao-25" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 25</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM PPL 2016</div>
+  <p>
+    Em alguns supermercados, é comum a venda de produtos em atacado com preços inferiores aos habituais. Um desses supermercados anunciou a venda de sabonetes em cinco opções de pacotes diferentes. Segue a descrição desses pacotes com as respectivas quantidades e preços.<br><br>
+    Pacote I: 3 unidades por R$ 2,10;<br>
+    Pacote II: 4 unidades por R$ 2,60;<br>
+    Pacote III: 5 unidades por R$ 3,00;<br>
+    Pacote IV: 6 unidades por R$ 3,90;<br>
+    Pacote V: 12 unidades por R$ 9,60.<br><br>
+    Todos os sabonetes que compõem esses pacotes são idênticos.<br>
+    Qual desses pacotes oferece o menor preço por sabonete?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q25" value="A">a) I</label>
+    <label><input type="radio" name="q25" value="B">b) II</label>
+    <label><input type="radio" name="q25" value="C">c) III</label>
+    <label><input type="radio" name="q25" value="D">d) IV</label>
+    <label><input type="radio" name="q25" value="E">e) V</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(25)">Concluí</button>
+    <button onclick="proximaQuestao(25)">Próxima questão</button>
+    <button onclick="questaoAnterior(25)">Questão anterior</button>
+    <button onclick="refazerQuestao(25)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 26 -->
+<div class="questao" data-id="26" id="questao-26" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 26</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM 2018</div>
+  <p>
+    Em um aeroporto, os passageiros devem submeter suas bagagens a uma das cinco máquinas de raio-X disponíveis ao adentrarem a sala de embarque. Num dado instante, o tempo gasto por essas máquinas para escanear a bagagem de cada passageiro e o número de pessoas presentes em cada fila estão apresentados em um painel, como mostrado na figura.
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0; text-align:center;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767188810/image-77.png_sgteck.webp alt="Painel das máquinas de raio-X" style="max-width:100%; height:auto;">
+  </div>
+
+  <p>
+    Um passageiro, ao chegar à sala de embarque desse aeroporto no instante indicado, visando esperar o menor tempo possível, deverá se dirigir à máquina
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q26" value="A">a) 1</label>
+    <label><input type="radio" name="q26" value="B">b) 2</label>
+    <label><input type="radio" name="q26" value="C">c) 3</label>
+    <label><input type="radio" name="q26" value="D">d) 4</label>
+    <label><input type="radio" name="q26" value="E">e) 5</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(26)">Concluí</button>
+    <button onclick="proximaQuestao(26)">Próxima questão</button>
+    <button onclick="questaoAnterior(26)">Questão anterior</button>
+    <button onclick="refazerQuestao(26)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 27 -->
+<div class="questao" data-id="27" id="questao-27" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 27</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM 2024</div>
+  <p>
+    Uma tubulação despeja sempre o mesmo volume de água por unidade de tempo em uma caixa-d’água, o que significa dizer que a vazão de água nessa tubulação é constante. Na junção dessa tubulação com a caixa-d’água, está instalada uma membrana de filtragem cujo objetivo é filtrar eventuais impurezas presentes na água, combinado a um bom fluxo de água. O fluxo (φ) de água através da superfície da membrana é diretamente proporcional à vazão de água na tubulação, medida em mililitro por segundo, e inversamente proporcional à área da superfície da membrana, medida em centímetro quadrado.<br>
+    A unidade de medida adequada para descrever o fluxo (φ) de água que atravessa a superfície da membrana é
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q27" value="A">A) mL · s · cm²</label>
+    <label><input type="radio" name="q27" value="B">(mL / s) · cm²</label>
+    <label><input type="radio" name="q27" value="C">C) mL / (cm² · s)</label>
+    <label><input type="radio" name="q27" value="D">D) cm² · s / mL</label>
+    <label><input type="radio" name="q27" value="E">E) cm² / (mL · s)</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(27)">Concluí</button>
+    <button onclick="proximaQuestao(27)">Próxima questão</button>
+    <button onclick="questaoAnterior(27)">Questão anterior</button>
+    <button onclick="refazerQuestao(27)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 28 -->
+<div class="questao" data-id="28" id="questao-28" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 28</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM PPL 2014</div>
+  <p>
+    Enquanto as lâmpadas comuns têm 8 mil horas de vida útil, as lâmpadas LED têm 50 mil horas.<br>
+    MetroCuritiba, 18 ago. 2011 (adaptado).<br>
+    De acordo com a informação e desprezando possíveis algarismos na parte decimal, a lâmpada LED tem uma durabilidade de
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q28" value="A">a) 1 750 dias a mais que a lâmpada comum.</label>
+    <label><input type="radio" name="q28" value="B">b) 2 000 dias a mais que a lâmpada comum.</label>
+    <label><input type="radio" name="q28" value="C">c) 2 083 dias a mais que a lâmpada comum.</label>
+    <label><input type="radio" name="q28" value="D">d) 42 000 dias a mais que a lâmpada comum.</label>
+    <label><input type="radio" name="q28" value="E">e) 1 008 000 dias a mais que a lâmpada comum.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(28)">Concluí</button>
+    <button onclick="proximaQuestao(28)">Próxima questão</button>
+    <button onclick="questaoAnterior(28)">Questão anterior</button>
+    <button onclick="refazerQuestao(28)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 29 -->
+<div class="questao" data-id="29" id="questao-29" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 29</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM 2025</div>
+  <p>
+    A final de um campeonato de futebol foi disputada em 2 tempos regulamentares, de 45 minutos cada, sem acréscimos, com uma prorrogação de 30 minutos, também sem acréscimos. Um jogador entrou no início do segundo tempo, com um equipamento para medir a distância percorrida durante sua participação no jogo. Ao final do segundo tempo regulamentar, esse jogador havia percorrido 4,5 km. Ele manteve na prorrogação a mesma velocidade média que havia mantido no segundo tempo regulamentar.<br>
+    A distância percorrida por esse jogador durante sua participação na partida, em quilômetro, foi
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q29" value="A">A) 4,5.</label>
+    <label><input type="radio" name="q29" value="B">B) 6,0.</label>
+    <label><input type="radio" name="q29" value="C">C) 7,5.</label>
+    <label><input type="radio" name="q29" value="D">D) 9,0.</label>
+    <label><input type="radio" name="q29" value="E">E) 12,0.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(29)">Concluí</button>
+    <button onclick="proximaQuestao(29)">Próxima questão</button>
+    <button onclick="questaoAnterior(29)">Questão anterior</button>
+    <button onclick="refazerQuestao(29)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 30 -->
+<div class="questao" data-id="30" id="questao-30" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 30</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2024</div>
+  <p>
+    Na primeira edição de uma Feira do Livro, a organização contou com a participação de dez voluntários, de mesma habilidade e experiência, que montaram cinco estandes de livros em uma semana, trabalhando todos os dias.<br>
+    Na segunda edição da Feira do Livro, a organização dispôs de duas semanas para montar os estandes. Considere que todos os novos voluntários escolhidos tenham a mesma experiência, habilidade e produtividade dos voluntários da primeira edição da feira e que trabalharão todos os dias nessas duas semanas.<br>
+    Considere duas situações para a segunda edição:<br>
+    – I: o número de voluntários permanecerá o mesmo;<br>
+    – II: o número de estandes a serem montados permanecerá o mesmo.<br><br>
+    Observe que o aumento no tempo de organização para montar os estandes, junto a uma das duas situações citadas, pode fazer o valor das outras variáveis (número de voluntários e de estandes) aumentar, diminuir ou permanecer igual.<br><br>
+    O número de estandes na situação I e o número de voluntários na situação II, na segunda edição da feira, comparados aos números da primeira edição, serão, respectivamente,
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q30" value="A">A) maior e maior.</label>
+    <label><input type="radio" name="q30" value="B">B) maior e menor.</label>
+    <label><input type="radio" name="q30" value="C">C) igual e igual.</label>
+    <label><input type="radio" name="q30" value="D">D) igual e menor.</label>
+    <label><input type="radio" name="q30" value="E">E) menor e menor.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(30)">Concluí</button>
+    <button onclick="proximaQuestao(30)">Próxima questão</button>
+    <button onclick="questaoAnterior(30)">Questão anterior</button>
+    <button onclick="refazerQuestao(30)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 31 -->
+<div class="questao" data-id="31" id="questao-31" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 31</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM LIBRAS 2017</div>
+  <p>
+    Para a construção de um edifício, o engenheiro responsável decidiu utilizar um novo elevador de carga, com o objetivo de transportar as lajotas do solo até o andar superior com maior eficiência. Testaram-se dois modelos de elevadores: o primeiro carrega 40 peças de lajotas por vez e demora 15 minutos para ir ao topo e retornar ao solo; o segundo carrega 60 peças de lajotas por vez e demora 21 minutos para percorrer o mesmo trajeto. O engenheiro decide verificar quanto tempo o primeiro demora para carregar 280 lajotas até o topo e voltar. Em seguida, decide calcular a quantidade máxima de lajotas que o segundo elevador carregaria nesse mesmo tempo.<br>
+    Nesses condições, a quantidade máxima de lajotas que o segundo elevador pode carregar é
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q31" value="A">A) 133.</label>
+    <label><input type="radio" name="q31" value="B">B) 261.</label>
+    <label><input type="radio" name="q31" value="C">C) 300.</label>
+    <label><input type="radio" name="q31" value="D">D) 392.</label>
+    <label><input type="radio" name="q31" value="E">E) 588.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(31)">Concluí</button>
+    <button onclick="proximaQuestao(31)">Próxima questão</button>
+    <button onclick="questaoAnterior(31)">Questão anterior</button>
+    <button onclick="refazerQuestao(31)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 32 -->
+<div class="questao" data-id="32" id="questao-32" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 32</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM 2020 - REAPLICAÇÃO</div>
+  <p>
+    Um motorista fez uma viagem de 100 km partindo da cidade A até a cidade B. Nos primeiros 30 km, a velocidade média na qual esse motorista viajou foi de 90 km/h. No segundo trecho, de 40 km, a velocidade média foi de 80 km/h.<br>
+    Suponha que a viagem foi realizada em 1h30 min.<br>
+    A velocidade média do motorista, em quilômetro por hora, no último trecho da viagem foi de
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q32" value="A">A) 45.</label>
+    <label><input type="radio" name="q32" value="B">B) 67.</label>
+    <label><input type="radio" name="q32" value="C">C) 77.</label>
+    <label><input type="radio" name="q32" value="D">D) 85.</label>
+    <label><input type="radio" name="q32" value="E">E) 113.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(32)">Concluí</button>
+    <button onclick="proximaQuestao(32)">Próxima questão</button>
+    <button onclick="questaoAnterior(32)">Questão anterior</button>
+    <button onclick="refazerQuestao(32)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 33 -->
+<div class="questao" data-id="33" id="questao-33" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 33</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM PPL 2015</div>
+  <p>
+    Uma confecção possuía 36 funcionários, alcançando uma produtividade de 5400 camisetas por dia, com uma jornada de trabalho diária dos funcionários de 6 horas. Entretanto, com o lançamento da nova coleção e de uma nova campanha de marketing, o número de encomendas cresceu de forma acentuada, aumentando a demanda diária para 21600 camisetas. Buscando atender essa nova demanda, a empresa aumentou o quadro de funcionários para 96. Ainda assim, a carga horária de trabalho necessita ser ajustada.<br>
+    Qual deve ser a nova jornada de trabalho diária dos funcionários para que a empresa consiga atender a demanda?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q33" value="A">A) 1 hora e 30 minutos.</label>
+    <label><input type="radio" name="q33" value="B">B) 2 horas e 15 minutos.</label>
+    <label><input type="radio" name="q33" value="C">C) 9 horas.</label>
+    <label><input type="radio" name="q33" value="D">D) 16 horas.</label>
+    <label><input type="radio" name="q33" value="E">E) 24 horas.</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(33)">Concluí</button>
+    <button onclick="proximaQuestao(33)">Próxima questão</button>
+    <button onclick="questaoAnterior(33)">Questão anterior</button>
+    <button onclick="refazerQuestao(33)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 34 -->
+<div class="questao" data-id="34" id="questao-34" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 34</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+  <div class="fonte">ENEM PPL 2024</div>
+  <p>
+    Em um supermercado, uma marca de papel higiênico é comercializada em cinco diferentes tipos de pacotes, contendo quantidades distintas de rolos em cada um. Todos os rolos são de mesma largura e com metragens lineares diversas. Os preços de cada tipo de pacote são distintos, e as especificações são estas:<br>
+    – tipo I: pacote contendo 4 rolos, com metragem linear de 60 m por rolo, ao preço de R$ 4,90;<br>
+    – tipo II: pacote contendo 12 rolos, com metragem linear de 20 m por rolo, ao preço de R$ 4,50;<br>
+    – tipo III: pacote contendo 16 rolos, com metragem linear de 30 m por rolo, ao preço de R$ 8,60;<br>
+    – tipo IV: pacote contendo 20 rolos, com metragem linear de 30 m por rolo, ao preço de R$ 11,00;<br>
+    – tipo V: pacote contendo 24 rolos, com metragem linear de 20 m por rolo, ao preço de R$ 8,70.<br>
+    Um cliente vai a esse supermercado, avalia cada uma das especificações e resolve adquirir um pacote de papel higiênico que tenha o menor preço por metro linear.<br>
+    Qual foi o tipo de pacote adquirido por esse cliente?
+  </p>
+  <div class="alternativas">
+    <label><input type="radio" name="q34" value="A">A) I</label>
+    <label><input type="radio" name="q34" value="B">B) II</label>
+    <label><input type="radio" name="q34" value="C">C) III</label>
+    <label><input type="radio" name="q34" value="D">D) IV</label>
+    <label><input type="radio" name="q34" value="E">E) V</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(34)">Concluí</button>
+    <button onclick="proximaQuestao(34)">Próxima questão</button>
+    <button onclick="questaoAnterior(34)">Questão anterior</button>
+    <button onclick="refazerQuestao(34)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 35 -->
+<div class="questao" data-id="35" id="questao-35" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 35</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+  <div class="fonte">ENEM 2023</div>
+  <p>
+    Um supermercado conta com cinco caixas disponíveis para pagamento. Foram instaladas telas que apresentam o tempo médio gasto por cada caixa para iniciar e finalizar o atendimento de cada cliente, e o número de pessoas presentes na fila de cada caixa em tempo real. Um cliente, na hora de passar sua compra, sabendo que cada um dos cinco caixas iniciará um novo atendimento naquele momento, pretende gastar o menor tempo possível de espera na fila. Ele observa que as telas apresentam as informações a seguir:
+  </p>
+  <ul>
+    <li>Caixa I: atendimento 12 minutos, 5 pessoas na fila.</li>
+    <li>Caixa II: atendimento 6 minutos, 9 pessoas na fila.</li>
+    <li>Caixa III: atendimento 5 minutos, 6 pessoas na fila.</li>
+    <li>Caixa IV: atendimento 15 minutos, 2 pessoas na fila.</li>
+    <li>Caixa V: atendimento 9 minutos, 3 pessoas na fila.</li>
+  </ul>
+  <p>Para alcançar seu objetivo, o cliente deverá escolher o caixa</p>
+  <div class="alternativas">
+    <label><input type="radio" name="q35" value="A">a) I</label>
+    <label><input type="radio" name="q35" value="B">b) II</label>
+    <label><input type="radio" name="q35" value="C">c) III</label>
+    <label><input type="radio" name="q35" value="D">d) IV</label>
+    <label><input type="radio" name="q35" value="E">e) V</label>
+  </div>
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(35)">Concluí</button>
+    <button onclick="proximaQuestao(35)">Próxima questão</button>
+    <button onclick="questaoAnterior(35)">Questão anterior</button>
+    <button onclick="refazerQuestao(35)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 36 -->
+<div class="questao" data-id="36" id="questao-36" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 36</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+
+  <div class="fonte">ENEM PPL 2019</div>
+
+  <p>
+    Para a compra de um repelente eletrônico, uma pessoa fez uma pesquisa nos
+    mercados de seu bairro. Cada tipo de repelente pesquisado traz escrito no
+    rótulo da embalagem as informações quanto à duração, em dia, associada à
+    quantidade de horas de utilização por dia. Essas informações e o preço por
+    unidade foram representados no quadro.
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0; text-align:center;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767188919/image-53-2_jcma01.webp alt="Tabela com duração e preço dos repelentes eletrônicos" 
+      style="max-width:100%; height:auto; border:1px dashed #aaa; padding:10px;"
+    />
+    <!-- Cole o link da imagem no atributo src -->
+  </div>
+
+  <p>
+    A pessoa comprará aquele que apresentar o <strong>menor custo diário</strong>,
+    quando ligado durante <strong>8 horas por dia</strong>. Nessas condições,
+    o repelente eletrônico que essa pessoa comprará é do tipo
+  </p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q36" value="A"> a) I</label>
+    <label><input type="radio" name="q36" value="B"> b) II</label>
+    <label><input type="radio" name="q36" value="C"> c) III</label>
+    <label><input type="radio" name="q36" value="D"> d) IV</label>
+    <label><input type="radio" name="q36" value="E"> e) V</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(36)">Concluí</button>
+    <button onclick="proximaQuestao(36)">Próxima questão</button>
+    <button onclick="questaoAnterior(36)">Questão anterior</button>
+    <button onclick="refazerQuestao(36)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 37 -->
+<div class="questao" data-id="37" id="questao-37" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 37</div>
+    <div class="dificuldade medio">Médio</div>
+  </div>
+
+  <div class="fonte">ENEM PPL 2022</div>
+
+  <p>
+    Demografia médica é o estudo da população de médicos sob vários aspectos
+    quantitativos e qualitativos. Um dos componentes desse estudo é a densidade
+    médica, a qual é obtida dividindo-se o número de médicos registrados no
+    Conselho Federal de Medicina (CFM) em uma região pela respectiva quantidade
+    de pessoas da Unidade Federativa (UF) correspondente à região em estudo.
+    A tabela apresenta informações sobre cinco unidades federativas,
+    relativamente ao total de médicos registrados no CFM e à população existente.
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0; text-align:center;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767189026/image-49_f11gnh.webp alt="Tabela com número de médicos e população das unidades federativas"
+      style="max-width:100%; height:auto; border:1px dashed #aaa; padding:10px;"
+    />
+    <!-- Cole o link da imagem no atributo src -->
+  </div>
+
+  <p>
+    Disponível em: www.cremesp.org.br.  
+    Acesso em: 24 jun. 2015 (adaptado).
+  </p>
+
+  <p>
+    <strong>Dentre as unidades federativas indicadas, qual apresenta a maior densidade médica?</strong>
+  </p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q37" value="A"> A) Distrito Federal.</label>
+    <label><input type="radio" name="q37" value="B"> B) Minas Gerais.</label>
+    <label><input type="radio" name="q37" value="C"> C) São Paulo.</label>
+    <label><input type="radio" name="q37" value="D"> D) Sergipe.</label>
+    <label><input type="radio" name="q37" value="E"> E) Piauí.</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(37)">Concluí</button>
+    <button onclick="proximaQuestao(37)">Próxima questão</button>
+    <button onclick="questaoAnterior(37)">Questão anterior</button>
+    <button onclick="refazerQuestao(37)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 38 -->
+<div class="questao" data-id="38" id="questao-38" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 38</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+
+  <div class="fonte">ENEM PPL 2013</div>
+
+  <p>
+    No filme <em>O colecionador de ossos</em>, produzido pela Columbia Pictures
+    Corporation — Universal Pictures, a pista deixada por um suspeito de certo
+    delito foi a marca de uma pegada no chão. Uma personagem do filme, ciente de
+    que a marca serviria de prova para a investigação, fotografou essa marca ao
+    lado de uma nota de dólar, que mede aproximadamente <strong>15 cm</strong>.
+  </p>
+
+  <p>
+    Disponível em: www.cinemenu.com.br.  
+    Acesso em: 15 jul. 2010 (adaptado).
+  </p>
+
+  <p>
+    Ao revelar a foto, essa personagem obteve uma imagem em que o comprimento da
+    cédula de dólar media <strong>3 cm</strong> e o da marca da pegada media
+    <strong>6 cm</strong>. Qual a relação numérica entre a marca no chão e a
+    marca na imagem revelada?
+  </p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q38" value="A"> A) 5 vezes maior.</label>
+    <label><input type="radio" name="q38" value="B"> B) 5 centímetros maior.</label>
+    <label><input type="radio" name="q38" value="C"> C) 9 centímetros maior.</label>
+    <label><input type="radio" name="q38" value="D"> D) 12 centímetros maior.</label>
+    <label><input type="radio" name="q38" value="E"> E) 12 vezes maior.</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(38)">Concluí</button>
+    <button onclick="proximaQuestao(38)">Próxima questão</button>
+    <button onclick="questaoAnterior(38)">Questão anterior</button>
+    <button onclick="refazerQuestao(38)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 39 -->
+<div class="questao" data-id="39" id="questao-39" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 39</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+
+  <div class="fonte">ENEM 2020</div>
+
+  <p>
+    Os gráficos representam a produção de peças em uma indústria e as horas
+    trabalhadas dos funcionários no período de cinco dias. Em cada dia, o
+    gerente de produção aplica uma metodologia diferente de trabalho. Seu
+    objetivo é avaliar a metodologia mais eficiente para utilizá-la como modelo
+    nos próximos períodos.
+  </p>
+
+  <p>
+    Sabe-se que, neste caso, quanto maior for a <strong>razão entre o número de
+    peças produzidas e o número de horas trabalhadas</strong>, maior será a
+    eficiência da metodologia.
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0; text-align:center;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767189108/image-398.png_gymel6.webp alt="Gráficos de produção de peças e horas trabalhadas ao longo de cinco dias"
+      style="max-width:100%; height:auto; border:1px dashed #aaa; padding:10px;"
+    />
+    <!-- Cole o link da imagem no atributo src -->
+  </div>
+
+  <p>
+    <strong>Em qual dia foi aplicada a metodologia mais eficiente?</strong>
+  </p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q39" value="A"> a) 1</label>
+    <label><input type="radio" name="q39" value="B"> b) 2</label>
+    <label><input type="radio" name="q39" value="C"> c) 3</label>
+    <label><input type="radio" name="q39" value="D"> d) 4</label>
+    <label><input type="radio" name="q39" value="E"> e) 5</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(39)">Concluí</button>
+    <button onclick="proximaQuestao(39)">Próxima questão</button>
+    <button onclick="questaoAnterior(39)">Questão anterior</button>
+    <button onclick="refazerQuestao(39)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 40 -->
+<div class="questao" data-id="40" id="questao-40" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 40</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+
+  <div class="fonte">ENEM 2013</div>
+
+  <p>
+    Uma torneira não foi fechada corretamente e ficou pingando, da meia-noite às
+    seis horas da manhã, com a frequência de <strong>uma gota a cada três
+    segundos</strong>. Sabe-se que cada gota d’água tem volume de
+    <strong>0,2 mL</strong>.
+  </p>
+
+  <p>
+    <strong>
+      Qual foi o valor mais aproximado do total de água desperdiçada nesse
+      período, em litros?
+    </strong>
+  </p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q40" value="A"> a) 0,2</label>
+    <label><input type="radio" name="q40" value="B"> b) 1,2</label>
+    <label><input type="radio" name="q40" value="C"> c) 1,4</label>
+    <label><input type="radio" name="q40" value="D"> d) 12,9</label>
+    <label><input type="radio" name="q40" value="E"> e) 64,8</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(40)">Concluí</button>
+    <button onclick="proximaQuestao(40)">Próxima questão</button>
+    <button onclick="questaoAnterior(40)">Questão anterior</button>
+    <button onclick="refazerQuestao(40)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 41 -->
+<div class="questao" data-id="41" id="questao-41" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 41</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+
+  <div class="fonte">ENEM 2019</div>
+
+  <p>
+    A taxa de urbanização de um município é dada pela razão entre a população
+    urbana e a população total do município (isto é, a soma das populações rural
+    e urbana). Os gráficos apresentam, respectivamente, a população urbana e a
+    população rural de cinco municípios (I, II, III, IV, V) de uma mesma região
+    estadual.
+  </p>
+
+  <p>
+    Em reunião entre o governo do estado e os prefeitos desses municípios, ficou
+    acordado que o município com <strong>maior taxa de urbanização</strong>
+    receberá um investimento extra em infraestrutura.
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0; text-align:center;">
+    <img src=https://res.cloudinary.com/demx2vuon/image/upload/v1767189199/A-taxa-de-urbanizacao-de-um_wm0ntd.webp alt="Gráficos de população urbana e rural dos municípios I a V"
+      style="max-width:100%; height:auto; border:1px dashed #aaa; padding:10px;"
+    />
+    <!-- Cole o link da imagem no atributo src -->
+  </div>
+
+  <p>
+    <strong>Segundo o acordo, qual município receberá o investimento extra?</strong>
+  </p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q41" value="A"> a) I</label>
+    <label><input type="radio" name="q41" value="B"> b) II</label>
+    <label><input type="radio" name="q41" value="C"> c) III</label>
+    <label><input type="radio" name="q41" value="D"> d) IV</label>
+    <label><input type="radio" name="q41" value="E"> e) V</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(41)">Concluí</button>
+    <button onclick="proximaQuestao(41)">Próxima questão</button>
+    <button onclick="questaoAnterior(41)">Questão anterior</button>
+    <button onclick="refazerQuestao(41)">Refazer</button>
+  </div>
+</div>
+
+<!-- QUESTÃO 42 -->
+<div class="questao" data-id="42" id="questao-42" style="display:none;">
+  <div class="topo-questao">
+    <div class="numero">Questão 42</div>
+    <div class="dificuldade facil">Fácil</div>
+  </div>
+
+  <div class="fonte">ENEM 2022</div>
+
+  <p>
+    No período de 2005 a 2013, o valor de venda dos imóveis em uma cidade
+    apresentou alta, o que resultou no aumento dos aluguéis. Os gráficos
+    apresentam a evolução desses valores, para um mesmo imóvel, no mercado
+    imobiliário dessa cidade.
+  </p>
+
+  <!-- Espaço para imagem -->
+  <div style="margin:15px 0; text-align:center;">
+  <img src=https://cdn.designfast.io/image/2025-12-31/b9bb5be2-a99f-44f6-8d37-206a09d5da0f.webp alt="Gráficos da evolução do valor de venda dos imóveis e dos aluguéis"
+      style="max-width:100%; height:auto; border:1px dashed #aaa; padding:10px;"
+    />
+    <!-- Cole o link da imagem no atributo src -->
+  </div>
+
+  <p>
+    A rentabilidade do aluguel de um imóvel é calculada pela razão entre o valor
+    mensal de aluguel e o valor de mercado desse imóvel.
+  </p>
+
+  <p>
+    <strong>
+      Com base nos dados fornecidos, em que ano a rentabilidade do aluguel foi maior?
+    </strong>
+  </p>
+
+  <div class="alternativas">
+    <label><input type="radio" name="q42" value="A"> A) 2005</label>
+    <label><input type="radio" name="q42" value="B"> B) 2007</label>
+    <label><input type="radio" name="q42" value="C"> C) 2009</label>
+    <label><input type="radio" name="q42" value="D"> D) 2011</label>
+    <label><input type="radio" name="q42" value="E"> E) 2013</label>
+  </div>
+
+  <div class="acoes">
+    <button class="acerto" onclick="concluir(42)">Concluí</button>
+    <button onclick="proximaQuestao(42)">Próxima questão</button>
+    <button onclick="questaoAnterior(42)">Questão anterior</button>
+    <button onclick="refazerQuestao(42)">Refazer</button>
+  </div>
+</div>
+
+
+  <!-- QUESTÕES 03 a 42 devem ser adicionadas aqui -->
+
+  <p style="text-align:center; color:#666;">As questões 03 a 42 seguem o MESMO padrão visual e funcional.<br>Elas estarão no próximo arquivo conforme combinado.</p>
+
+  <script>
+  let concluidas = 0;
+  const total = 42;
+
+  // Gabaritos personalizados por questão
+  const gabaritos = {
+    1: 'A', 2: 'D', 3: 'A', 4: 'B', 5: 'D', 6: 'C', 7: 'E', 8: 'E', 9: 'B',
+    10: 'C', 11: 'C', 12: 'E', 13: 'C', 14: 'C', 15: 'D', 16: 'C', 17: 'A',
+    18: 'C', 19: 'A', 20: 'B', 21: 'E', 22: 'B', 23: 'E', 24: 'D', 25: 'C',
+    26: 'B', 27: 'C', 28: 'A', 29: 'C', 30: 'B', 31: 'C', 32: 'A', 33: 'C',
+    34: 'C', 35: 'E', 36: 'C', 37: 'A', 38: 'A', 39: 'C', 40: 'C', 41: 'C', 42: 'B'
+  };
+
+  // Dificuldade das questões
+  const dificuldades = {
+    1: 'medio', 2: 'medio', 3: 'medio', 4: 'medio', 5: 'medio', 6: 'medio',
+    7: 'medio', 8: 'medio', 9: 'medio', 10: 'medio', 11: 'medio', 12: 'medio',
+    13: 'medio', 14: 'medio', 15: 'medio', 16: 'facil', 17: 'facil', 18: 'facil',
+    19: 'facil', 20: 'medio', 21: 'medio', 22: 'facil', 23: 'medio', 24: 'facil',
+    25: 'facil', 26: 'facil', 27: 'medio', 28: 'facil', 29: 'facil', 30: 'medio',
+    31: 'facil', 32: 'facil', 33: 'facil', 34: 'medio', 35: 'facil', 36: 'medio',
+    37: 'medio', 38: 'facil', 39: 'facil', 40: 'facil', 41: 'facil', 42: 'facil'
+  };
+
+  // Atualiza contador e barra
+  function atualizar() {
+    document.getElementById('contador').innerText = concluidas;
+    document.getElementById('progress').style.width = (concluidas / total * 100) + '%';
+    localStorage.setItem('rp_prog_1', concluidas);
+  }
+
+  // Função para mostrar o modal de finalização e disparar confetes
+ function mostrarModalResultados() {
+  const respostas = JSON.parse(localStorage.getItem('respostas_lista2')) || {};
+  let facilAcertos = 0;
+  let medioAcertos = 0;
+  let dificilAcertos = 0;
+  let erradas = 0;
+
+  for (let id = 1; id <= total; id++) {
+    const resp = respostas[id];
+    if (resp && resp.concluida) {
+      const correta = gabaritos[id];
+      if (resp.resposta === correta) {
+        const dif = dificuldades[id];
+        if (dif === 'facil') facilAcertos++;
+        else if (dif === 'medio') medioAcertos++;
+        else if (dif === 'dificil') dificilAcertos++;
+      } else {
+        erradas++;
+      }
+    }
+  }
+
+  const resultadoElem = document.getElementById('resultado-dificuldades');
+  resultadoElem.innerHTML = `
+    Acertos por dificuldade:<br>
+    <strong>Fáceis:</strong> ${facilAcertos} <br>
+    <strong>Médias:</strong> ${medioAcertos} <br>
+    <strong>Difíceis:</strong> ${dificilAcertos} <br>
+    <strong>Total errado:</strong> ${erradas}
+  `;
+
+  document.getElementById('modal-final').style.display = 'flex';
+
+  // Dispara confetes coloridos na tela
+  confetti({
+    particleCount: 150,
+    spread: 70,
+    origin: { y: 0.6 }
+  });
+}
+
+  function fecharModal() {
+    document.getElementById('modal-final').style.display = 'none';
+  }
+
+  // Verifica se todas as questões foram concluídas e mostra modal
+  function verificarFinalizacao() {
+    if (concluidas === total) {
+      mostrarModalResultados();
+    }
+  }
+
+  function concluir(id) {
+    const questao = document.querySelector(`.questao[data-id='${id}']`);
+    const radios = questao.querySelectorAll('input[type="radio"]');
+    let respostaSelecionada = null;
+    radios.forEach(radio => {
+      if (radio.checked) respostaSelecionada = radio.value;
+    });
+    if (!respostaSelecionada) {
+      alert('Por favor, selecione uma alternativa antes de concluir.');
+      return;
+    }
+
+    const correta = gabaritos[id];
+
+    // Salvar estado da questão no localStorage
+    let respostas = JSON.parse(localStorage.getItem('respostas_lista2')) || {};
+    if (!respostas[id]) {
+      concluidas++;
+      atualizar();
+    }
+    respostas[id] = {
+      resposta: respostaSelecionada,
+      concluida: true
+    };
+    localStorage.setItem('respostas_lista2', JSON.stringify(respostas));
+
+    // Desabilita alternativas e colore labels
+    radios.forEach(radio => {
+      radio.disabled = true;
+      const label = radio.parentElement;
+      if (radio.value === correta) {
+        label.style.backgroundColor = '#55efc4'; // verde
+      }
+      if (radio.checked && radio.value !== correta) {
+        label.style.backgroundColor = '#ff7675'; // vermelho
+      }
+    });
+
+    verificarFinalizacao();
+  }
+
+  function proximaQuestao(idAtual) {
+    const atual = document.getElementById(`questao-${idAtual}`);
+    const proximo = document.getElementById(`questao-${idAtual + 1}`);
+    if (atual) atual.style.display = 'none';
+    if (proximo) proximo.style.display = 'block';
+  }
+  
+  function refazerQuestao(id) {
+  const questao = document.querySelector(`.questao[data-id='${id}']`);
+  // Habilitar alternativas e limpar seleção
+  const radios = questao.querySelectorAll('input[type="radio"]');
+  radios.forEach(radio => {
+    radio.disabled = false;
+    radio.checked = false;
+    radio.parentElement.style.backgroundColor = '';
+  });
+
+  // Atualizar localStorage e progresso
+  let respostas = JSON.parse(localStorage.getItem('respostas_lista2')) || {};
+  if (respostas[id] && respostas[id].concluida) {
+    delete respostas[id];
+    localStorage.setItem('respostas_lista2', JSON.stringify(respostas));
+    concluidas--;
+    atualizar();
+  }
+}
+
+  function questaoAnterior(idAtual) {
+    const atual = document.getElementById(`questao-${idAtual}`);
+    const anterior = document.getElementById(`questao-${idAtual - 1}`);
+    if (atual) atual.style.display = 'none';
+    if (anterior) anterior.style.display = 'block';
+  }
+
+  const btnTodas = document.getElementById('btn-todas-questoes');
+  const listaQuestoes = document.getElementById('lista-questoes');
+
+  // Cria botões das questões para navegação rápida
+  for (let i = 1; i <= 42; i++) {
+    const numBtn = document.createElement('button');
+    numBtn.textContent = i;
+    numBtn.style.cssText = `
+      margin: 3px; padding: 6px 10px; background: #a29bfe; border: none; border-radius: 4px; 
+      cursor: pointer; font-size: 13px; color: white;
+    `;
+    numBtn.onclick = () => {
+      document.querySelectorAll('.questao').forEach(q => q.style.display = 'none');
+      const questaoEscolhida = document.getElementById(`questao-${i}`);
+      if (questaoEscolhida) questaoEscolhida.style.display = 'block';
+      listaQuestoes.style.display = 'none';
+    };
+    listaQuestoes.appendChild(numBtn);
+  }
+
+  btnTodas.onclick = () => {
+    listaQuestoes.style.display = (listaQuestoes.style.display === 'none') ? 'block' : 'none';
+  }
+
+  // Restaura as respostas e status no carregamento da página
+  window.onload = () => {
+    let respostas = JSON.parse(localStorage.getItem('respostas_lista2')) || {};
+    concluidas = 0;
+
+    const questoes = document.querySelectorAll('.questao');
+    let aberta = false;
+
+    for (let i = 0; i < questoes.length; i++) {
+      const q = questoes[i];
+      const id = parseInt(q.getAttribute('data-id'));
+      const estado = respostas[id];
+
+      if (estado && estado.concluida) {
+        concluidas++;
+        const radios = q.querySelectorAll('input[type="radio"]');
+        const correta = gabaritos[id];
+
+        radios.forEach(radio => {
+          radio.disabled = true;
+          if (radio.value === estado.resposta) {
+            radio.checked = true;
+            if (radio.value === correta) {
+              radio.parentElement.style.backgroundColor = '#55efc4';
+            } else {
+              radio.parentElement.style.backgroundColor = '#ff7675';
+            }
+          } else if (radio.value === correta) {
+            radio.parentElement.style.backgroundColor = '#55efc4';
+          }
+        });
+      } else {
+        const radios = q.querySelectorAll('input[type="radio"]');
+        radios.forEach(radio => {
+          radio.disabled = false;
+          radio.checked = false;
+          radio.parentElement.style.backgroundColor = '';
+        });
+      }
+
+      if (!aberta) {
+        if (!estado || !estado.concluida) {
+          q.style.display = 'block';
+          aberta = true;
+        } else {
+          q.style.display = 'none';
+        }
+      } else {
+        q.style.display = 'none';
+      }
+    }
+    if (!aberta && questoes.length > 0) {
+      questoes[0].style.display = 'block';
+    }
+
+    atualizar();
+    verificarFinalizacao();
+  };
+</script>
+
+
+</body>
+</html>
+
